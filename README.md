@@ -25,18 +25,18 @@ Xcode 16 veya üstü gerekir. Uygulama iOS 17+ çalışır.
 
 | Yol | İçerik |
 | --- | --- |
-| `Sources/IzsuKit` | Veri: sayfa okuma, modeller, takip eşleştirme, ilçe/mahalle rehberi |
+| `IzsuKit` | Veri: sayfa okuma, modeller, takip eşleştirme, ilçe/mahalle rehberi |
 | `App` | SwiftUI ekranları, bildirimler, canlı etkinlik |
 | `Widget` | Widget ve canlı etkinlik görünümleri |
 | `Shared` | Uygulama ile widget'ın ortak renk, su ve zaman kodu |
 
 ```bash
-swift test
+swift test --package-path IzsuKit
 ```
 
 ## Veri nereden geliyor
 
-İZSU'nun herkese açık bir kesinti API'si belgelenmiş değil. Uygulama, "Arıza ve Bakım Bilgisi Sorgulama" sayfasının veri akışını (`RSC: 1` başlığıyla, olmazsa HTML) okur. Site yapısı değişirse uygulama "kesinti yok" demez, sayfanın okunamadığını söyler; düzeltilecek yer `Sources/IzsuKit/OutageParser.swift`.
+İZSU'nun herkese açık bir kesinti API'si belgelenmiş değil. Uygulama, "Arıza ve Bakım Bilgisi Sorgulama" sayfasının veri akışını (`RSC: 1` başlığıyla, olmazsa HTML) okur. Site yapısı değişirse uygulama "kesinti yok" demez, sayfanın okunamadığını söyler; düzeltilecek yer `IzsuKit/Sources/IzsuKit/OutageParser.swift`.
 
 ## Sınırlar
 
@@ -50,4 +50,4 @@ swift test
 
 ## Ekran görüntüleri
 
-GitHub Actions her kod gönderiminde uygulamayı simülatörde açıp [`docs/screenshots`](docs/screenshots) klasörünü günceller. Görüntüler sabit bir örnek veriyle (30.12.2026, 16:30) alınır.
+GitHub Actions iş akışı (`.github/workflows/ios.yml`) uygulamayı macOS'ta derler, simülatörde sabit bir örnek veriyle (30.12.2026, 16:30) açar ve görüntüleri `docs/screenshots` klasörüne kaydeder.

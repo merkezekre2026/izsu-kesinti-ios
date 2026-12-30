@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Unit tests
-        run: swift test
+        run: swift test --package-path IzsuKit
 
       - name: Build app and widget
         run: |

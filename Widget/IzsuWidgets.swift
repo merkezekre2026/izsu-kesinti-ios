@@ -125,7 +125,7 @@ struct StatusWidgetView: View {
         switch family {
         case .accessoryCircular:
             Gauge(value: entry.current?.progress(at: entry.date) ?? 0) {
-                Image(systemName: entry.current == nil ? "drop.fill" : "drop.degreesign.slash.fill")
+                Image(systemName: entry.current == nil ? "drop.fill" : "drop.triangle.fill")
             }
             .gaugeStyle(.accessoryCircularCapacity)
             .containerBackground(.clear, for: .widget)

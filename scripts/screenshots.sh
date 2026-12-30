@@ -14,7 +14,7 @@ xcrun simctl bootstatus "$UDID" -b
 xcrun simctl status_bar "$UDID" override --time "16:30" --batteryState charged --batteryLevel 100 --cellularBars 4 || true
 xcrun simctl install "$UDID" "$APP"
 
-export SIMCTL_CHILD_IZSU_FIXTURE="$ROOT/Tests/IzsuKitTests/Fixtures/sayfa.rsc"
+export SIMCTL_CHILD_IZSU_FIXTURE="$ROOT/IzsuKit/Tests/IzsuKitTests/Fixtures/sayfa.rsc"
 export SIMCTL_CHILD_IZSU_NOW="2026-12-30T16:30:00+03:00"
 
 shot() { # name screen follow appearance

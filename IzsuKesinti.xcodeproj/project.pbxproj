@@ -62,7 +62,7 @@
 		};
 		"A1000000000000000000001E" = {
 			"isa" = "XCLocalSwiftPackageReference";
-			"relativePath" = ".";
+			"relativePath" = "IzsuKit";
 		};
 		"A10000000000000000000064" = {
 			"isa" = "XCSwiftPackageProductDependency";

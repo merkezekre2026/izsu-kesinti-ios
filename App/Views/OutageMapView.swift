@@ -18,9 +18,9 @@ struct OutageMapView: View {
     var body: some View {
         TimelineView(.periodic(from: .now, by: 60)) { context in
             let now = store.now(context.date)
-            let pins = pins(at: now)
+            let shown = pins(at: now)
             Map(position: $position) {
-                ForEach(pins) { pin in
+                ForEach(shown) { pin in
                     Annotation(pin.district.name, coordinate: CLLocationCoordinate2D(
                         latitude: pin.district.lat, longitude: pin.district.lon)) {
                         marker(pin, now: now)
@@ -28,9 +28,9 @@ struct OutageMapView: View {
                 }
             }
             .mapStyle(.standard(elevation: .flat, pointsOfInterest: .excludingAll))
-            .safeAreaInset(edge: .bottom) { legend(pins: pins) }
+            .safeAreaInset(edge: .bottom) { legend(pins: shown) }
             .sheet(item: $selected) { district in
-                sheet(district, now: now)
+                districtSheet(district, now: now)
             }
         }
         .navigationTitle("Harita")
@@ -88,7 +88,7 @@ struct OutageMapView: View {
         .padding(12)
     }
 
-    private func sheet(_ district: District, now: Date) -> some View {
+    private func districtSheet(_ district: District, now: Date) -> some View {
         NavigationStack {
             ScrollView {
                 OutageSection(title: district.name,
