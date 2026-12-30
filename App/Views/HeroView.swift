@@ -52,7 +52,7 @@ struct HeroView: View {
                 .padding(.top, 6)
                 .fixedSize(horizontal: false, vertical: true)
 
-            Spacer(minLength: 56)
+            Spacer(minLength: 40)
 
             if let outage = content.outage {
                 NavigationLink(value: outage) {
@@ -60,7 +60,7 @@ struct HeroView: View {
                         VStack(alignment: .leading, spacing: 2) {
                             Text("\(outage.title), \(TimeText.range(outage, now: now))")
                                 .font(.subheadline.weight(.semibold))
-                            Text(outage.areaList).font(.footnote).opacity(0.85).lineLimit(1)
+                            Text(areaSummary(outage)).font(.footnote).opacity(0.85).lineLimit(1)
                         }
                         Spacer()
                         Image(systemName: "chevron.right").font(.footnote.bold())
@@ -82,9 +82,17 @@ struct HeroView: View {
         .padding(.horizontal, 20)
         .padding(.top, 64)
         .padding(.bottom, 20)
-        .frame(maxWidth: .infinity, minHeight: 440, alignment: .leading)
+        .frame(maxWidth: .infinity, minHeight: 410, alignment: .leading)
         .background(LivingWater(level: content.level))
         .clipShape(UnevenRoundedRectangle(bottomLeadingRadius: 32, bottomTrailingRadius: 32, style: .continuous))
+    }
+
+    /// The followed neighbourhoods come first, so they are not lost in a truncated list.
+    private func areaSummary(_ outage: Outage) -> String {
+        let followed = Set(store.follows.flatMap(\.neighborhoodIDs))
+        let isMine = { (area: AffectedArea) in area.id.map(followed.contains) ?? false }
+        return (outage.areas.filter(isMine) + outage.areas.filter { !isMine($0) })
+            .map(\.name).joined(separator: ", ")
     }
 
     private func makeContent() -> Content {
@@ -119,7 +127,7 @@ struct HeroView: View {
             return Content(place: outage.districtName,
                            headline: TimeText.duration(outage.end.timeIntervalSince(now)),
                            caption: "sonra suyun gelmesi bekleniyor",
-                           level: 0.08 + 0.42 * outage.progress(at: now), outage: outage)
+                           level: 0.16 + 0.46 * outage.progress(at: now), outage: outage)
         }
         if let outage = mine.first(where: { $0.phase(at: now) == .upcoming }) {
             return Content(place: outage.districtName,

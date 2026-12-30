@@ -67,6 +67,8 @@ public enum OutageParser {
             areas.append(AffectedArea(id: nil, name: TurkishText.titleCase(name)))
         }
 
+        areas.sort { $0.name.compare($1.name, locale: TurkishText.locale) == .orderedAscending }
+
         let typeID = item["arizaTipId"] as? Int ?? 0
         let title = text(item["tip"])
         var details = text(item["aciklama"])

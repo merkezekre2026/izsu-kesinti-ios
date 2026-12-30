@@ -6,8 +6,8 @@ struct OutageMapView: View {
     @Environment(AppStore.self) private var store
     @State private var selected: District?
     @State private var position = MapCameraPosition.region(MKCoordinateRegion(
-        center: CLLocationCoordinate2D(latitude: 38.55, longitude: 27.15),
-        span: MKCoordinateSpan(latitudeDelta: 1.7, longitudeDelta: 1.7)))
+        center: CLLocationCoordinate2D(latitude: 38.53, longitude: 27.26),
+        span: MKCoordinateSpan(latitudeDelta: 1.4, longitudeDelta: 2.35)))
 
     private struct Pin: Identifiable {
         let district: District

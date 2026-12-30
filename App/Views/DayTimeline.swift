@@ -64,21 +64,20 @@ struct DayTimeline: View {
                     let start = position(outage.start, in: width)
                     let end = position(outage.end, in: width)
                     let present = position(now, in: width)
-                    let tint = Palette.tint(outage.kind)
+                    let tint = outage.phase(at: now) == .ended ? Palette.secondaryInk : Palette.tint(outage.kind)
                     ZStack(alignment: .leading) {
                         Capsule().fill(tint.opacity(0.28))
-                            .frame(width: max(6, end - start))
+                            .frame(width: max(10, end - start), height: 10)
                             .offset(x: start)
                         if present > start {
                             Capsule().fill(tint)
-                                .frame(width: max(6, min(end, present) - start))
+                                .frame(width: max(10, min(end, present) - start), height: 10)
                                 .offset(x: start)
                         }
                         Rectangle().fill(Palette.ink.opacity(0.55))
-                            .frame(width: 1.5, height: 28)
+                            .frame(width: 1.5, height: 32)
                             .offset(x: present)
                     }
-                    .frame(height: 10)
                     .frame(maxHeight: .infinity)
                 }
             }
