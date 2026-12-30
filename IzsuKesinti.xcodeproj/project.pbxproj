@@ -1,0 +1,388 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "77";
+	"objects" = {
+		"A10000000000000000000004" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "App";
+			"sourceTree" = "<group>";
+		};
+		"A10000000000000000000005" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Shared";
+			"sourceTree" = "<group>";
+		};
+		"A10000000000000000000006" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Widget";
+			"sourceTree" = "<group>";
+		};
+		"A10000000000000000000014" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder";
+			"path" = "Config";
+			"sourceTree" = "<group>";
+		};
+		"A10000000000000000000007" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "IzsuKesinti.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"A10000000000000000000008" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.app-extension";
+			"includeInIndex" = "0";
+			"path" = "IzsuWidgetExtension.appex";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"A10000000000000000000003" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"A10000000000000000000007",
+				"A10000000000000000000008",
+			);
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"A10000000000000000000002" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"A10000000000000000000004",
+				"A10000000000000000000005",
+				"A10000000000000000000006",
+				"A10000000000000000000014",
+				"A10000000000000000000003",
+			);
+			"sourceTree" = "<group>";
+		};
+		"A1000000000000000000001E" = {
+			"isa" = "XCLocalSwiftPackageReference";
+			"relativePath" = ".";
+		};
+		"A10000000000000000000064" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "IzsuKit";
+		};
+		"A10000000000000000000065" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "A10000000000000000000064";
+		};
+		"A10000000000000000000066" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"A10000000000000000000067" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"A10000000000000000000065",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"A10000000000000000000068" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"A100000000000000000000C8" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "IzsuKit";
+		};
+		"A100000000000000000000C9" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "A100000000000000000000C8";
+		};
+		"A100000000000000000000CA" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"A100000000000000000000CB" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"A100000000000000000000C9",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"A100000000000000000000CC" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"A10000000000000000000028" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "A10000000000000000000008";
+			"settings" = {
+				"ATTRIBUTES" = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		"A10000000000000000000029" = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"dstPath" = "";
+			"dstSubfolderSpec" = "13";
+			"files" = (
+				"A10000000000000000000028",
+			);
+			"name" = "Embed Foundation Extensions";
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"A1000000000000000000002A" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "A10000000000000000000001";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "A1000000000000000000000B";
+			"remoteInfo" = "IzsuWidgetExtension";
+		};
+		"A1000000000000000000002B" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "A1000000000000000000000B";
+			"targetProxy" = "A1000000000000000000002A";
+		};
+		"A1000000000000000000012D" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"SWIFT_VERSION" = "5.0";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "1.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ONLY_ACTIVE_ARCH" = "YES";
+				"ENABLE_TESTABILITY" = "YES";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+			};
+		};
+		"A1000000000000000000012E" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"SWIFT_VERSION" = "5.0";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "1.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"VALIDATE_PRODUCT" = "YES";
+			};
+		};
+		"A1000000000000000000012C" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"A1000000000000000000012D",
+				"A1000000000000000000012E",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"A10000000000000000000137" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.izsukesinti.app";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Config/App-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Su Kesinti";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+		};
+		"A10000000000000000000138" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.izsukesinti.app";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Config/App-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Su Kesinti";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+		};
+		"A10000000000000000000136" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"A10000000000000000000137",
+				"A10000000000000000000138",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"A10000000000000000000141" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.izsukesinti.app.widget";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Config/Widget-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Su Kesinti";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"SKIP_INSTALL" = "YES";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+		};
+		"A10000000000000000000142" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.izsukesinti.app.widget";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Config/Widget-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Su Kesinti";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"SKIP_INSTALL" = "YES";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+		};
+		"A10000000000000000000140" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"A10000000000000000000141",
+				"A10000000000000000000142",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"A1000000000000000000000A" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "IzsuKesinti";
+			"productName" = "IzsuKesinti";
+			"productType" = "com.apple.product-type.application";
+			"productReference" = "A10000000000000000000007";
+			"buildConfigurationList" = "A10000000000000000000136";
+			"buildPhases" = (
+				"A10000000000000000000066",
+				"A10000000000000000000067",
+				"A10000000000000000000068",
+				"A10000000000000000000029",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"A1000000000000000000002B",
+			);
+			"fileSystemSynchronizedGroups" = (
+				"A10000000000000000000004",
+				"A10000000000000000000005",
+			);
+			"packageProductDependencies" = (
+				"A10000000000000000000064",
+			);
+		};
+		"A1000000000000000000000B" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "IzsuWidgetExtension";
+			"productName" = "IzsuWidgetExtension";
+			"productType" = "com.apple.product-type.app-extension";
+			"productReference" = "A10000000000000000000008";
+			"buildConfigurationList" = "A10000000000000000000140";
+			"buildPhases" = (
+				"A100000000000000000000CA",
+				"A100000000000000000000CB",
+				"A100000000000000000000CC",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"fileSystemSynchronizedGroups" = (
+				"A10000000000000000000005",
+				"A10000000000000000000006",
+			);
+			"packageProductDependencies" = (
+				"A100000000000000000000C8",
+			);
+		};
+		"A10000000000000000000001" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "1";
+				"LastUpgradeCheck" = "1600";
+			};
+			"buildConfigurationList" = "A1000000000000000000012C";
+			"developmentRegion" = "tr";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = (
+				"tr",
+				"Base",
+			);
+			"mainGroup" = "A10000000000000000000002";
+			"packageReferences" = (
+				"A1000000000000000000001E",
+			);
+			"minimizedProjectReferenceProxies" = "1";
+			"preferredProjectObjectVersion" = "77";
+			"productRefGroup" = "A10000000000000000000003";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"A1000000000000000000000A",
+				"A1000000000000000000000B",
+			);
+		};
+	};
+	"rootObject" = "A10000000000000000000001";
+}
